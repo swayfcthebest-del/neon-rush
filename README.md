@@ -1,2 +1,2 @@
-# neon-rush
+index.html
 My NEON RUSH arcade game
